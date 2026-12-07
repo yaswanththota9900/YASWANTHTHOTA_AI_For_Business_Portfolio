@@ -5,13 +5,13 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 Applied AI Solutions for Business and Technology<br>
 YASWANTH THOTA<br>
 Reflection section<br>
-Learnt about various techniques of data visualization in several modules, NLP techniques and widgets package python in module 7, PCA and t-SNE in module 5.
+Learnt about various techniques of data visualization in several modules, NLP techniques and widgets package python in module 7, PCA and t-SNE in module 5.<br>
 Skills you developed 
-Enhanced my data preprocessing, data visualization techniques. Learnt more about dimensionality reduction and why it is important.
+Enhanced my data preprocessing, data visualization techniques. Learnt more about dimensionality reduction and why it is important.<br>
 How these projects prepare you for real-world ML tasks
-Projects include steps such as data preprocessing, data transformation, feature engineering, data reduction, test/train split, data validation, etc all are done in real world basis for every project(in a larger scale). Conducting these is a basis against a simple baseline for every model building. Classification, Decision Trees are very important models in real world, along with NLP and Neural Nets.
+Projects include steps such as data preprocessing, data transformation, feature engineering, data reduction, test/train split, data validation, etc all are done in real world basis for every project(in a larger scale). Conducting these is a basis against a simple baseline for every model building. Classification, Decision Trees are very important models in real world, along with NLP and Neural Nets.<br>
 AI Statement 
-Used GenAI to fix errors in the colab notebooks as mentioned by instructors.
+Used GenAI to fix errors in the colab notebooks as mentioned by instructors.<br>
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
